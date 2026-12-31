@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Which scanners work</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <h1>Which scanners work</h1>
+    <p>The app is in beta. Few scanners have been tested with it so far. This page keeps those apart from the ones that should work but have not been tried.</p>
+    <p>Version of 31 December 2026.</p>
+
+    <h2>Tested</h2>
+    <p>With two phones, a Samsung Galaxy S9 (Android 10) and a Galaxy S21 Ultra (Android 15), through a USB hub with a charger plugged in. That was in October 2026, with the app as it was then:</p>
+    <div class="table">
+      <table>
+        <thead>
+          <tr><th scope="col">Scanner</th><th scope="col">Connection</th><th scope="col">What was tested</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Canon CanoScan LiDE 400</th>
+            <td>USB</td>
+            <td>Both phones: several pages each to PDF (75 dpi, colour), JPEG (300 dpi, greyscale) and PNG (600 dpi, black and white)</td>
+          </tr>
+          <tr>
+            <th scope="row">Canon PIXMA MP250</th>
+            <td>USB</td>
+            <td>Galaxy S9: the same. Galaxy S21 Ultra: two pages to PDF at 75 dpi in colour</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The phone's camera, through Google's document scanner, was tested on both phones too. It needs Google Play services.</p>
+
+    <h2>Should work, not tested</h2>
+    <h3>Scanners that need no driver</h3>
+    <p>Many newer multifunction printers scan over a common standard called eSCL, also known as AirScan. The app uses it over Wi-Fi and over USB. Over USB it was tested with the CanoScan LiDE 400 above, over Wi-Fi only with a simulated scanner on a computer. No scanner with a document feeder, or with two-sided scanning, has been tested.</p>
+    <h3>Older scanners on USB</h3>
+    <p>The app has drivers from the SANE project for about 600 USB scanners and multifunction printers. Apart from the two above, none has been tested with the app:</p>
+    <ul>
+      <li><strong>Canon</strong>: PIXMA, MAXIFY, imageCLASS and i-SENSYS multifunction printers, and CanoScan 8800F, 9000F, LiDE 300 and LiDE 400 (pixma); older CanoScan LiDE and N models (plustek); DR, CR and P document scanners (canon_dr)</li>
+      <li><strong>HP</strong>: ScanJet models from several generations (hp, hp3900, hp5400, hp5590, rts8891, avision, plustek); LaserJet M1005 and M1120 (hpljm1005)</li>
+      <li><strong>Fujitsu and Ricoh</strong>: fi and ScanSnap document scanners (fujitsu)</li>
+      <li><strong>Avision, Kodak, Minolta, Visioneer and Xerox</strong>: document scanners and some flatbeds, such as Avision AV, Kodak i, Visioneer 9000 and Xerox DocuMate models (avision)</li>
+      <li><strong>Epson, Genius, Mustek, Plustek</strong>: a few older flatbeds (plustek)</li>
+      <li><strong>Lexmark and Dell</strong>: X1100 and X1200 series, X74, Dell A920 (lexmark)</li>
+      <li><strong>UMAX</strong>: Astra 1220U, 1600U, 2000U, 2100U, 4400, 4450 and 4900, and the 3400, 3450 and 5400 (umax1220u, rts8891, hp3900, plustek)</li>
+    </ul>
+    <p>The names in brackets are SANE's names for the drivers.</p>
+
+    <h2>Does not work</h2>
+    <ul>
+      <li>Scanners that need a firmware file from the maker's Windows driver each time they start.</li>
+      <li>Scanners on a parallel or SCSI port.</li>
+    </ul>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>A phone or tablet with Android 8 or newer that can use USB devices.</li>
+      <li>For a scanner on USB, a small USB-C to USB-A adapter (OTG) and the scanner's own cable. With a plain USB-C to USB-C cable, the Galaxy S21 Ultra did not see the CanoScan LiDE 400.</li>
+      <li>For a scanner that takes its power from USB, such as the LiDE 400, better a USB hub with a charger plugged in. Without it, the phones in the test did not always power the scanner.</li>
+    </ul>
+
+    <h2>Printing</h2>
+    <p>Through Android's print dialog and a print service on the phone, a document was printed on a Xerox Phaser 3020 over Wi-Fi. The app can also print to some printers on USB by itself. That part has not been tested with a real printer yet.</p>
+
+    <h2>Report how yours does</h2>
+    <p>Write to <a href="mailto:petar.popov.apps@gmail.com">petar.popov.apps@gmail.com</a>, also when it works: the scanner's name, your phone, how they are connected, and what happened. When something went wrong, use Settings, Share engine log in the app right after it, before you close the app, and add the text to your mail.</p>
+  </body>
+</html>
